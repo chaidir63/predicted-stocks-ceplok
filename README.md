@@ -1,3 +1,7 @@
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/chaidir63/predicted-stocks-ceplok/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/chaidir63/predicted-stocks-ceplok/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+
 # Ceplok Equities — Quiet Basket, 8% Cap
 
 makefun anchor 3f2c27603b3a8558c49b404553ad9af71bad5e74 round 35201491
