@@ -49,3 +49,7 @@ your own machine or server using `PREDICTED_API_URL` (defaults to `https://api.p
 - **Hard gates**: `status != "gone"`, `complete == true` on deadline, `pre_window_fills == 0`, `out_of_class_fills == 0`,
   `window_fills >= 10`, and `tagged_orders / orders_accepted >= 0.80`.
 - **Paid places**: Require beating the zero-excess-return cash par floor (`MPPM(gamma = 10) > 0`).
+
+## Strategy
+
+See **[STRATEGY.md](STRATEGY.md)** for the full trading strategy: MPPM(gamma=10) objective, 4-vs-12 momentum signal, 8% per-symbol cap, 2% starter basket, Yahoo price feed, exit rules, order tagging (`mf1.<commit8>.<n>`), and hard-gate compliance (`>=10 fills`, `>=80% tagged`).
