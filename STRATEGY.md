@@ -68,6 +68,17 @@ This is a short-term momentum signal: the fast window must pull away from the sl
 2. **Flat signal with existing position** → reduce to a 2% starter holding.
 3. **Price unavailable** → skip that symbol for the tick (do not throw).
 
+## Risk Limits
+
+| Rule | Threshold | Action |
+|------|-----------|--------|
+| **Max position per symbol** | 8% of equity | Clamped by `MAX_POSITION_FRAC` (default `0.08`, range 1%–25%) |
+| **Starter basket** | 2% of equity | Opened when signal is flat and no position exists |
+| **Negative momentum** | Signal = -1 | Full exit on the affected symbol |
+| **Circuit breaker** | Portfolio equity drops 3% below starting equity | Stop all trading until the next session |
+
+The 8% per-symbol cap and 2% starter level are intentionally conservative to keep MPPM(gamma = 10) penalty terms small. The 3% circuit breaker is a hard stop: if the live portfolio equity measured against the account equity at session start falls by 3 % or more, the bot suspends all order activity until the start-of-day equity reference is refreshed.
+
 ## Competition Hard Gates
 
 The bot is designed to clear all hard gates required for paid placement:
